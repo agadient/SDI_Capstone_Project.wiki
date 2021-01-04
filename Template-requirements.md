@@ -12,14 +12,16 @@ _login button_
 '/User' Content Endpoint
 >Get
 
->Post
+_>Post (stretch)_
 
 '/Admin' Content Endpoint
 >Get
 
->Post
+_>Post(stretch)_
 
->Delete
+_>Delete(stretch)_
+
+File Hierarchy 
 
 ***
 ### Databases 
