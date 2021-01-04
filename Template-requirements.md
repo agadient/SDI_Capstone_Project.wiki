@@ -6,11 +6,11 @@ _login button_
 
 ***
 ### Spring Boot/Express Backend
-Public Content Endpoint
+'/Public' Content Endpoint
 
-User Content Endpoint
+'/User' Content Endpoint
 
-Admin Content Endpoint
+'/Admin' Content Endpoint
 
 ***
 ### Databases 
