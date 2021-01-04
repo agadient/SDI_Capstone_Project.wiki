@@ -22,9 +22,11 @@ _login button_
 >Delete _(stretch)_
 
 
->>>**File Hierarchy **
+>>>**File Hierarchy**
 >>>>Model
+
 >>>>View
+
 >>>>Controller
 
 ***
