@@ -11,11 +11,14 @@ _login button_
 
 '/User' Content Endpoint
 >Get
+
 >Post
 
 '/Admin' Content Endpoint
 >Get
+
 >Post
+
 >Delete
 
 ***
