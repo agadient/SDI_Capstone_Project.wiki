@@ -7,10 +7,16 @@ _login button_
 ***
 ### Spring Boot/Express Backend
 '/Public' Content Endpoint
+>Get 
 
 '/User' Content Endpoint
+>Get
+>Post
 
 '/Admin' Content Endpoint
+>Get
+>Post
+>Delete
 
 ***
 ### Databases 
