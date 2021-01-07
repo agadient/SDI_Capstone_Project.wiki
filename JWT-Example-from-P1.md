@@ -1,10 +1,17 @@
 {
+
     "exp": 1607480648, 
+
     "iat": 1607479748, 
+
     "auth_time": 1607479748, 
-    "jti": "0f253982-11d5-4e0c-8510-d9427ba1620f", 
+
+    "jti": "0f253982-11d5-4e0c-8510-d9427ba1620f",
+ 
     "iss": "https://login.dsop.io/auth/realms/baby-yoda", 
+
     "aud": "platform1_a8604cc9-f5e9-4656-802d-d05624370245_mission-staging-general", 
+
     "sub": "be066970-a7ed-4122-8b05-7bc63a7dd3dd", // Keycloak ID
     "typ": "ID", 
     "azp": "platform1_a8604cc9-f5e9-4656-802d-d05624370245_mission-staging-general", 
